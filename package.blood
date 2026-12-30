@@ -1,0 +1,5 @@
+Package {
+    name: "albumin_hello"
+    version: "1.0.0"
+    src: "src"
+}

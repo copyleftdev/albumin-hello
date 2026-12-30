@@ -1,0 +1,4 @@
+/// A tiny package for trying out the Albumin registry.
+namespace albumin_hello
+
+pub fn hello(name: str) -> str { "Hello, $name!" }
