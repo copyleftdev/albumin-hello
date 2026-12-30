@@ -5,4 +5,4 @@ on:
 permissions: {}
 jobs:
   crossmatch:
-    uses: copyleftdev/albumin/.github/workflows/crossmatch.yml@7e028eaf528adb401790426e41380742ed7c7769
+    uses: copyleftdev/albumin/.github/workflows/crossmatch.yml@8c4e7532736bdf2444e3b6413b518afbb93aa100
